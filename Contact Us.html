@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact Us</title>
+<link rel="stylesheet" type="text/css" href="contact Us.css" />
+</head>
+<body>
+
+<!-- Header: Logo and Description -->
+<div class="header">
+  <img src="logo.jpeg" alt="Hawk Eyes Logo" class="logo-img" />
+</div>
+
+<!-- Navigation section with search and buttons -->
+<div class="nav-section">
+  <div class="search-container">
+    <input type="text" placeholder="Search..." class="search-input" />
+    <button class="search-btn" aria-label="Search">🔍</button>
+  </div>
+ <div class="nav-buttons">
+  <a href="Index.html" class="nav-btn">HOME</a>
+  <a href="About US.html" class="nav-btn">ABOUT US</a>
+  <a href="Gallery.html" class="nav-btn">BIRD SPECIES GALLERY</a>
+  <a href="Bookings.html" class="nav-btn">BOOKINGS</a>
+</div>
+
+</div>
+
+<!-- Contact Us Section -->
+<div class="contact-background">
+  <form class="contact-form" action="https://formsubmit.co/YOUR_EMAIL_HERE" method="POST">
+
+    <input type="hidden" name="_subject" value="New Contact Form Submission">
+    <input type="hidden" name="_captcha" value="false">
+
+    <h2>Contact Us</h2>
+
+    <div class="form-group">
+      <label for="name">FULL NAME</label>
+      <input type="text" id="name" name="name" required placeholder="Your full name">
+    </div>
+
+    <div class="form-group">
+      <label for="email">EMAIL ADDRESS</label>
+      <input type="email" id="email" name="email" required placeholder="Your email">
+    </div>
+
+    <div class="form-group">
+      <label for="message">MESSAGE</label>
+      <textarea id="message" name="message" required placeholder="Write your message here" rows="5"></textarea>
+    </div>
+
+    <button type="submit" class="submit-btn">SEND MESSAGE</button>
+  </form>
+</div>
+
+
+
+<!-- Footer with social icons -->
+<div class="footer">
+  <a href="https://www.pinterest.com/pin/464927794648601193/" target="_blank" rel="noopener" aria-label="Pinterest">
+    <img src="pint.png" class="social-icon" alt="Pinterest" />
+  </a>
+  <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="X">
+    <img src="twitter.png" class="social-icon" alt="X" />
+  </a>
+  <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+    <img src="ig.png" class="social-icon" alt="Instagram" />
+  </a>
+  <a href="https://telegram.org" target="_blank" rel="noopener" aria-label="Telegram">
+    <img src="telegram.png" class="social-icon" alt="Telegram" />
+  </a>
+</div>
+
+</body>
+</html>

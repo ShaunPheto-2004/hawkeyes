@@ -1,0 +1,298 @@
+<style>
+  /* Basic Reset */
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Trajan Pro', serif;
+    background-color: #d2a26b; /* matching the page's brownish tone */
+  }
+
+  /* Header Styles */
+  .header {
+    text-align: center;
+    padding: 20px;
+  }
+
+  .logo-img {
+    max-width: 200px;
+    height: auto;
+  }
+
+  /* Footer Styles */
+  .footer {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 10px;
+    background-color: #222;
+  }
+
+  .social-icon {
+    width: 40px;
+    height: 40px;
+    transition: transform 0.3s;
+  }
+
+  /* Main Content Styles */
+  .main-section {
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+  }
+
+  /* Image grid with 3 columns and 2 rows */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: 20px;
+  }
+
+  /* Card styles for each bird */
+  .card {
+    background-color: #f0c070; /* matching page's tone */
+    padding: 10px;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+  }
+
+  /* Hover effect for cards: levitate and zoom */
+  .card:hover {
+    transform: scale(1.05) translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    z-index: 10;
+  }
+
+  /* Bird images inside cards */
+  .card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+    transition: transform 0.3s;
+  }
+
+  /* Bird caption */
+  .caption {
+    margin-top: 18px;
+    font-weight: bold;
+    text-align: center;
+  }
+
+  /* Bird description */
+  .description {
+    margin-top: 5px;
+    font-size: 0.9em;
+    line-height: 1.4;
+  }
+
+  /* For the bottom media links */
+  .media-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 0;
+    font-size: 2em;
+  }
+ /* @font-face rule assuming you have the font file named 'TrajanPro.ttf' in a 'fonts' directory */
+  @font-face {
+    font-family: 'Trajan Pro';
+    src: url('fonts/TrajanPro.ttf') format('truetype');
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Trajan Pro', serif;
+    background-color: #f4f2e8;
+    color: #000;
+  }
+
+  /* Header: Logo Image and Description with black background and white text */
+  .header {
+    display: flex;
+    align-items: center;
+    background-color: #000; /* Black background */
+    padding: 20px;
+    color: #fff; /* White text */
+  }
+
+  .logo-img {
+    height: 80px; /* Adjust as needed */
+    margin-right: 40px;
+  }
+
+  .description {
+    max-width: 700px;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+ .nav-buttons a {
+  text-decoration: none; /* Remove underline */
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: 'Trajan Pro', serif;
+  background: linear-gradient(to right, red, orange, yellow);
+  color: black;
+  transition: background 0.5s, transform 0.3s;
+}
+
+.nav-buttons a:hover {
+  background: linear-gradient(to right, yellow, orange, red);
+  transform: translateY(-5px);
+}
+
+  .nav-section {
+    background-image: url('birds view.jpeg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 35px 40px;
+    flex-wrap: wrap;
+    font-family: 'Trajan Pro', serif;
+  }
+
+  .search-container {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    min-width: 200px;
+  }
+
+  .search-input {
+    padding: 8px 12px;
+    width: 250px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+  }
+
+  /* Customised gradient navigation buttons with black text */
+  .nav-btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-family: 'Trajan Pro', serif;
+    background: linear-gradient(to right, red, orange, yellow);
+    color: black; /* Text color black */
+    transition: background 0.5s;
+  }
+
+  /* Hover effect: reverse gradient */
+  .nav-btn:hover {
+    background: linear-gradient(to right, yellow, orange, red);
+  }
+
+  /* Container for navigation buttons */
+  .nav-buttons {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+  }
+
+  /* Main Body Grid with 2x2 layout */
+  .body-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: 20px;
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: auto;
+    font-family: 'Trajan Pro', serif;
+  }
+
+  /* Cell styles */
+  .cell {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-radius: 8px;
+  }
+
+  /* Image styling */
+  .image-cell img {
+    width: 550px;
+    height: auto;
+    border-radius: 8px;
+  }
+
+  /* Text content styling */
+  .text-content {
+    flex: 1;
+  }
+
+  .text-content h2 {
+    margin-top: 0;
+  }
+
+  /* Additional info section styling */
+  .additional-info {
+    background-color: #8b5e3c;
+    color: #fff;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 8px;
+    max-width: 1200px;
+  }
+
+  /* Footer styling */
+  .footer {
+    background-color: #8b5e3c;
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .social-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  /* Responsive adjustments */
+  @media(max-width: 768px) {
+    .body-grid {
+      grid-template-columns: 1fr;
+    }
+    .text-content {
+      padding: 0;
+    }
+    .cell {
+      flex-direction: column;
+      align-items: center;
+    }
+    .image-cell img {
+      width: 100%;
+    }
+  }
+  /* Add levitate effect to navigation buttons on hover */
+.nav-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: 'Trajan Pro', serif;
+  background: linear-gradient(to right, red, orange, yellow);
+  color: black;
+  transition: background 0.5s, transform 0.3s;
+}
+
+.nav-btn:hover {
+  background: linear-gradient(to right, yellow, orange, red);
+  transform: translateY(-5px); /* levitate effect */
+}
+</style>

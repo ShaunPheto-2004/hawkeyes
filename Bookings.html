@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bookings</title>
+<link rel="stylesheet" href="Bookings.css">
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+  <img src="logo.jpeg" alt="Hawk Eyes Logo" class="logo-img" />
+</div>
+
+<!-- Navigation -->
+<div class="nav-section">
+  <div class="search-container">
+    <input type="text" placeholder="Search..." class="search-input" />
+    <button class="search-btn" aria-label="Search">🔍</button>
+  </div>
+  <div class="nav-buttons">
+    <a href="Index.html" class="nav-btn">HOME</a>
+    <a href="About US.html" class="nav-btn">ABOUT US</a>
+    <a href="Gallery.html" class="nav-btn">BIRD SPECIES GALLERY</a>
+    <a href="Contact US.html" class="nav-btn">CONTACT US</a>
+  </div>
+</div>
+
+<!-- ✅ Booking Form (Now sends to your email through FormSubmit) -->
+<!-- Booking Form Section with Background -->
+<div class="form-background">
+  <form class="form-section" action="https://formsubmit.co/YOUR_EMAIL_HERE" method="POST">
+
+    <input type="hidden" name="_subject" value="New Booking Request">
+    <input type="hidden" name="_captcha" value="false">
+
+    <div class="form-group">
+      <label for="date">DATE OF CHOICE</label>
+      <input type="date" id="date" name="date" required />
+    </div>
+
+    <div class="form-group">
+      <label for="vehicle">VEHICLE SELECTED</label>
+      <input type="text" id="vehicle" name="vehicle" required />
+    </div>
+
+    <div class="form-group">
+      <label for="duration">DURATION OF VISIT</label>
+      <input type="text" id="duration" name="duration" required />
+    </div>
+
+    <div class="form-group">
+      <label for="package">PACKAGE TERMS</label>
+      <input type="text" id="package" name="package" required />
+    </div>
+
+    <button type="submit" class="bookings">SUBMIT BOOKING</button>
+
+  </form>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+  <a href="https://www.pinterest.com" target="_blank"><img src="pint.png" class="social-icon"></a>
+  <a href="https://twitter.com" target="_blank"><img src="twitter.png" class="social-icon"></a>
+  <a href="https://www.instagram.com" target="_blank"><img src="ig.png" class="social-icon"></a>
+  <a href="https://telegram.org" target="_blank"><img src="telegram.png" class="social-icon"></a>
+</div>
+
+</body>
+</html>

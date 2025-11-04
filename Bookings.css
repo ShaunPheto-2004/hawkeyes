@@ -1,0 +1,198 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+body {
+  margin: 0;
+  font-family: 'Trajan Pro', serif;
+  background-color: #f4f2e8;
+  color: #000;
+}
+
+/* Header */
+.header {
+  background-color: #000;
+  text-align: center;
+  padding: 20px 0;
+}
+.logo-img {
+  height: 80px;
+}
+
+/* Navigation */
+.nav-section {
+  background-image: url('birds view.jpeg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding: 35px 40px;
+  flex-wrap: wrap;
+}
+
+.search-container {
+  flex: 1;
+  display: flex;
+}
+.search-input {
+  padding: 8px 12px;
+  width: 250px;
+  border-radius: 4px;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.nav-btn {
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  background: linear-gradient(to right, red, orange, yellow);
+  font-family: 'Trajan Pro', serif;
+  color: black;
+  transition: 0.3s;
+}
+.nav-btn:hover {
+  transform: translateY(-5px);
+}/* For
+m background wrapper */
+.form-background {
+  background-image: url('birds-view.jpeg'); /* Replace with your image file */
+  background-size: cover;
+  background-position: center;
+  padding: 80px 20px; /* Space around the form */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.nav-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: 'Trajan Pro', serif;
+  background: linear-gradient(to right, red, orange, yellow);
+  color: black;
+  text-decoration: none; /* Important for <a> links */
+  transition: background 0.5s, transform 0.3s;
+}
+
+.nav-btn:hover {
+  background: linear-gradient(to right, yellow, orange, red);
+  transform: translateY(-5px);
+}
+
+/* Form styling to stand out on top of background */
+.form-section {
+  background-color: rgba(183, 107, 66, 0.95); /* semi-transparent */
+  padding: 40px;
+  max-width: 750px;
+  border-radius: 12px;
+  flex-grow: 0; 
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  border: 2px solid #8b3f1e;
+  transition: transform 0.3s;
+}
+
+.form-section:hover {
+  transform: translateY(-3px);
+}
+
+/* Form container - wider, balanced, and visually prominent */
+.form-section {
+  background-color: #b76b42; /* slightly richer brown */
+  padding: 40px;
+  max-width: 750px; /* nice width for desktop */
+  margin: 60px auto;
+  border-radius: 12px;
+  flex-grow: 1; 
+  display: flex;
+  flex-direction: column;
+  gap: 25px; /* space between form rows */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3); /* subtle depth */
+  border: 2px solid #8b3f1e; /* stronger border to define form */
+  transition: transform 0.3s;
+}
+
+.form-section:hover {
+  transform: translateY(-3px); /* slight lift on hover */
+}
+
+/* Form rows */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px; /* space between label and input */
+}
+
+/* Labels */
+.form-group label {
+  font-weight: bold;
+  font-size: 15px;
+  color: #fff;
+}
+
+/* Inputs */
+.form-group input {
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 2px solid #5a2f16;
+  font-size: 15px;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Input hover & focus effect */
+.form-group input:hover,
+.form-group input:focus {
+  border-color: #ff8c42;
+  box-shadow: 0 0 6px rgba(255,140,66,0.5);
+  outline: none;
+}
+
+/* Submit Button */
+.bookings {
+  background-color: #ff6347;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  width: 100%;
+  font-weight: bold;
+  font-size: 16px;
+  transition: 0.3s;
+}
+.bookings:hover {
+  background-color: #ff4500;
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* ✅ Footer spaced away from form */
+.footer {
+  margin-top: 60px;
+  background-color: #8b5e3c;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+.social-icon {
+  width: 40px;
+  transition: 0.3s;
+}
+.social-icon:hover {
+  transform: scale(1.1);
+}
